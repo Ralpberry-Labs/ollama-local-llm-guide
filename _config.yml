@@ -1,0 +1,6 @@
+title: "Ollama Local LLM Guide: Run LLMs Locally on Mac, Windows and Linux (Hardware, Models, Tools, Setup)"
+description: "Ollama local LLM guide: run LLMs locally on Mac, Windows and Linux. RAM/VRAM sizing, tokens-per-second math, best open-weight models by memory, Ollama vs LM Studio vs llama.cpp vs MLX vs vLLM, setup steps, OpenAI-compatible APIs, local RAG, tuning and troubleshooting."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
